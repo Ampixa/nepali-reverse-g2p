@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "lexicons": [],
+    "training_corpus_jsonl": [
+      "reverse_g2p_corpus_v1/rows.jsonl"
+    ],
+    "profiles": [
+      "spoken_nepali_linguistic"
+    ],
+    "target": "akshara",
+    "device": "cpu",
+    "pairs": 48470,
+    "train_rows": 43555,
+    "dev_rows": 3958,
+    "test_rows": 957,
+    "source_vocab_size": 58,
+    "target_vocab_size": 2732
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.2745910422811293,
+      "dev": {
+        "loss": 1.0191996149870945,
+        "exact": 0.415,
+        "char_error_rate": 0.20836379587659015,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 61.938
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7974692739166419,
+      "dev": {
+        "loss": 0.6657646366367981,
+        "exact": 0.587,
+        "char_error_rate": 0.1244333966954233,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 62.789
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5304476826280358,
+      "dev": {
+        "loss": 0.5330231832605071,
+        "exact": 0.641,
+        "char_error_rate": 0.09811375932153824,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 62.791
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3930278738591776,
+      "dev": {
+        "loss": 0.469962098309121,
+        "exact": 0.662,
+        "char_error_rate": 0.09284983184676122,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 62.803
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.2969115426647224,
+      "dev": {
+        "loss": 0.3978700661522678,
+        "exact": 0.705,
+        "char_error_rate": 0.07866647170638982,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.255
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.25187282237726655,
+      "dev": {
+        "loss": 0.4023318886950147,
+        "exact": 0.689,
+        "char_error_rate": 0.08612370229565726,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 62.85
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.22681986443943047,
+      "dev": {
+        "loss": 0.36502532686888817,
+        "exact": 0.715,
+        "char_error_rate": 0.07618072817663402,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.35
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.20082163900855435,
+      "dev": {
+        "loss": 0.3699408069141849,
+        "exact": 0.713,
+        "char_error_rate": 0.07135546132475508,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.528
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.1712602768485778,
+      "dev": {
+        "loss": 0.3445013077802997,
+        "exact": 0.721,
+        "char_error_rate": 0.06916215821026465,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.506
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.15129937608654467,
+      "dev": {
+        "loss": 0.3420075433364781,
+        "exact": 0.72,
+        "char_error_rate": 0.07062436028659161,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.562
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.13880637285599942,
+      "dev": {
+        "loss": 0.353194423614934,
+        "exact": 0.724,
+        "char_error_rate": 0.07033191987132621,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.445
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.1334280059431808,
+      "dev": {
+        "loss": 0.35656250158310143,
+        "exact": 0.712,
+        "char_error_rate": 0.07120924111712239,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.524
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.13291149527742877,
+      "dev": {
+        "loss": 0.3577269683280507,
+        "exact": 0.727,
+        "char_error_rate": 0.0678461763415704,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.742
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.10959782230473905,
+      "dev": {
+        "loss": 0.36786625679796947,
+        "exact": 0.71,
+        "char_error_rate": 0.07530340693083784,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 63.504
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.12757674318346557,
+      "dev": {
+        "loss": 0.3668157737679988,
+        "exact": 0.722,
+        "char_error_rate": 0.07237900277818395,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.439
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.13323373549312417,
+      "dev": {
+        "loss": 0.37457349103785176,
+        "exact": 0.73,
+        "char_error_rate": 0.07486474630793975,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.513
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.1269152769423819,
+      "dev": {
+        "loss": 0.3654604690932692,
+        "exact": 0.715,
+        "char_error_rate": 0.06974703904079543,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.212
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.10751606303678886,
+      "dev": {
+        "loss": 0.35394132592079514,
+        "exact": 0.739,
+        "char_error_rate": 0.06360579032022226,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 59.458
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.08687400733049398,
+      "dev": {
+        "loss": 0.33946532939274765,
+        "exact": 0.745,
+        "char_error_rate": 0.05892674367597602,
+        "rows": 3958,
+        "decoded_rows": 1000
+      },
+      "seconds": 64.576
+    }
+  ],
+  "best_epoch": 19,
+  "test": {
+    "loss": 0.2878453491946958,
+    "exact": 0.7795193312434692,
+    "char_error_rate": 0.04862641398560306,
+    "rows": 957,
+    "decoded_rows": 957
+  },
+  "checkpoint": "artifacts/reverse_g2p_linguistic_v1/checkpoint.pt"
+}

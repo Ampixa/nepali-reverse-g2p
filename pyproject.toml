@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nepali-reverse-g2p"
+version = "0.1.0"
+description = "Learned reverse G2P for Nepali phone sequences to Devanagari spellings"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Ampixa"}]
+dependencies = ["torch>=2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

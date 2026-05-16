@@ -1,0 +1,15 @@
+{
+  "rows": 48470,
+  "profiles": {
+    "spoken_nepali_linguistic": 48470
+  },
+  "forward_sources": {
+    "spoken_nepali_linguistic:lexicon": 48470
+  },
+  "sources": {
+    "google_ne_lr_2018": 48470
+  },
+  "ambiguous_phone_sequences": {
+    "spoken_nepali_linguistic": 1878
+  }
+}
